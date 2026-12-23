@@ -4,7 +4,6 @@
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=pragna7&label=Profile%20Views&color=0e75b6&style=flat" alt="pragna7" />
 </p>
-
 <p align="center">
 <a href="https://github.com/ryo-ma/github-profile-trophy">
 <img src="https://github-profile-trophy.vercel.app/?username=pragna7&theme=flat&margin-w=10&margin-h=10"/>
