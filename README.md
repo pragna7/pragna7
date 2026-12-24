@@ -16,7 +16,7 @@
 - 🔭 Currently working on **Learning & Development Management Application**
 - 🌱 Learning **MERN Stack, Data Structures & Algorithms, AI & Machine Learning**
 - 💬 Ask me about **HTML, CSS, Bootstrap, JavaScript, Python, Java, C, SQL**
-- 🎯 Goal: Becoming a **Full Stack Software Engineer**
+- 🎯 Goal: Becoming a    **Full Stack Software Engineer**
 - ⚡ Fun fact: I love building practical projects that solve real-world problems
 
 ---
